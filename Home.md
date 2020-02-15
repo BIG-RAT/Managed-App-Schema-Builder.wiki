@@ -6,4 +6,8 @@ Jamf Pro 10.19 introduced a new feature that lets Jamf Pro admins easily create 
 
 The Managed App Schema Builder tool lets anyone who's already familiar with property lists (plists), app domains, keys and values quickly and easily create basic manifests without knowing how to create a JSON Schema formatted file.
 
-For a brief introduction on how to make custom settings configuration profiles, watch the first 16 minutes of Jamf's webinar *[How to Manage Microsoft Office 2019 for Mac](https://v637g.app.goo.gl/DCZkxe7rPBeBUifh9)
+For a brief introduction on application plists and how to use Jamf Pro to manage them, watch the first 16 minutes of Jamf's webinar [How to Manage Microsoft Office 2019 for Mac](https://v637g.app.goo.gl/DCZkxe7rPBeBUifh9).
+
+To get started, download the [latest release](../releases) of Managed App Schema Build and continue to...
+
+[App Overview](./appoverview)
