@@ -8,6 +8,8 @@ The Managed App Schema Builder tool lets anyone who's already familiar with prop
 
 For a brief introduction on application plists and how to use Jamf Pro to manage them, watch the first 16 minutes of Jamf's webinar [How to Manage Microsoft Office 2019 for Mac](https://v637g.app.goo.gl/DCZkxe7rPBeBUifh9).
 
+To learn more about this feature in Jamf Pro, visit [https://jamf.it/configuration-profile-manifests](https://jamf.it/configuration-profile-manifests).
+
 To get started, download the [latest release](../releases) of Managed App Schema Build and continue to...
 
 [QuickStart](./QuickStart)
