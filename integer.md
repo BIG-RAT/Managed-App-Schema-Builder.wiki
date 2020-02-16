@@ -38,4 +38,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[integer (from list)](./integer from list)
+[integer (from list)](./integer%20&lpar;from%20list&rpar;)
