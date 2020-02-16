@@ -41,4 +41,6 @@ Available value types are:
 
 [![Managed App Schema Builder app window for value types](images/app_window_select_value_type.png)](images/app_window_select_value_type.png)
 
+For additional schema formats, continue to...
+
 [array](./array)

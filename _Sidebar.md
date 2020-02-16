@@ -1,6 +1,6 @@
 1. [Introduction](./Home)
 2. [QuickStart](./QuickStart)
-3. [Schema](./QuickStart)  
+3. [Schema](./Schema)  
     * [array](./array)
     * [boolean](./boolean)
     * [date](./date)
