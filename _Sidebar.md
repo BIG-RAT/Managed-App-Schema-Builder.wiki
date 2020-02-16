@@ -5,5 +5,5 @@
     * [boolean](./boolean)
     * [date](./date)
     * [integer](./integer)
-    * [integer (from list)](./integer_list)
+    * [integer (from list)](./integer%20&lpar;from%20list&rpar;)
     * [string](./string)
