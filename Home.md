@@ -10,4 +10,4 @@ For a brief introduction on application plists and how to use Jamf Pro to manage
 
 To get started, download the [latest release](../releases) of Managed App Schema Build and continue to...
 
-[App Overview](./appoverview)
+[QuickStart](./QuickStart)
