@@ -1,4 +1,4 @@
-An array allows admins to build a list of item and each value will use the string format.
+An array allows admins to build a list of items and each value will use the string format.
 
 [![Managed App Schema Builder app array](images/app_window_array.png)](images/app_window_array.png)
 
@@ -23,6 +23,10 @@ A manifest array for a fictional app called Disk Manager includes the following:
 },
 ```
 
+Jamf Pro will display:
+
+[![Jamf Pro array display](images/jamf_pro_array.jpg)](images/jamf_pro_array.jpg)
+
 This generates the XML equivalent of:
 
 ```
@@ -38,10 +42,6 @@ This generates the XML equivalent of:
   </dict>
 </plist>
 ```
-
-Jamf Pro will display:
-
-[![Jamf Pro array display](images/jamf_pro_array.jpg)](images/jamf_pro_array.jpg)
 
 Optional tweak: Consider changing `"title": "Entries"` in the manifest to `"title": "Domain"` to better indicate the type of information that admins should enter into the fields.
 
