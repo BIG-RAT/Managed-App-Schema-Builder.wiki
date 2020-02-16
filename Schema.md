@@ -8,24 +8,18 @@ A manifest for a fictional app called Disk Manager may include this title sectio
 
 ```
 {
+"title": "Disk Manager (com.mooserat.diskmanager)",
+"description": "Managed settings for Disk Manager",
+```
+
+Optional tweak: Consider adding some metadata to this section to include authorship and feedback information.
+
+```
+{
     "title": "Disk Manager (net.talkingmoose.diskmanager)",
     "description": "Manages Disk Manager application settings",
     "__version": "10",
-    "__feedback": "bill@talkingmoose.net",
-    "type": "object",
-    "options": {
-        "remove_empty_properties": true
-    },
-    "definitions": {
-        "policy_group": {
-            "type": "object",
-            "format": "grid",
-            "options": {
-                "collapsed": true,
-                "disable_properties": true
-            }
-        }
-    },
+    "__feedback": "help@mooserat.com",
 ```
 
 Managed App Schema Builder generates schema for several value types. Choosing the correct value type sets the correct value type in the resulting XML deployed to computers.
