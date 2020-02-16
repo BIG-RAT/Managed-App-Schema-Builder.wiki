@@ -2,6 +2,7 @@
 2. [QuickStart](./QuickStart)
 3. [Schema](./Schema)  
     * [array](./array)
+    * [array (from list)](array%20&lpar;from%20list&rpar;)
     * [boolean](./boolean)
     * [date](./date)
     * [integer](./integer)

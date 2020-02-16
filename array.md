@@ -47,4 +47,4 @@ Optional tweak: Consider changing `"title": "Entries"` in the manifest to `"titl
 
 For additional schema formats, continue to...
 
-[boolean](./boolean)
+[array (from list)](array%20&lpar;from%20list&rpar;)
