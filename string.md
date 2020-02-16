@@ -21,7 +21,7 @@ A manifest array for a fictional app called Disk Manager includes the following:
 
 Jamf Pro will display:
 
-[![Jamf Pro string display](images/jamf_pro_string.jpg)](images/jamf_pro_string.jpg)
+[![Jamf Pro string display](images/jamf_pro_string.png)](images/jamf_pro_string.png)
 
 This generates the XML equivalent of:
 
