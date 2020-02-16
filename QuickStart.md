@@ -1,3 +1,5 @@
+_Click images to view full size_
+
 [![Managed App Schema Builder app window and elements](images/app_window_elements.png)](images/app_window_elements.jpg)
 
 1. After launching the app, enter an app name and/or app domain name in the Preference Domain field.
@@ -21,3 +23,7 @@
 8. Click the Save button to export the JSON Schema manifest to a file.
 
 9. To edit a manifest file, click the Import button and choose the JSON Schema manifest file. (Note: This only supports manifest files created by this app.)
+
+For details about the format of the JSON file, continue to...
+
+[Schema](./Schema)
