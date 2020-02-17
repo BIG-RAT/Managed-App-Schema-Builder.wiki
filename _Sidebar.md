@@ -8,3 +8,4 @@
     * [integer](integer)
     * [integer (from list)](integer%20&lpar;from%20list&rpar;)
     * [string](string)
+[License](license)
