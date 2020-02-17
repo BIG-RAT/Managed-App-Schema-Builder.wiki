@@ -38,4 +38,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[date](./date)
+[date](date)

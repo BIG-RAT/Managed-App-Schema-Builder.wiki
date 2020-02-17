@@ -12,4 +12,4 @@ To learn more about this feature in Jamf Pro, visit [https://jamf.it/configurati
 
 To get started, download the [latest release](../releases) of Managed App Schema Build and continue to...
 
-[QuickStart](./QuickStart)
+[QuickStart](QuickStart)

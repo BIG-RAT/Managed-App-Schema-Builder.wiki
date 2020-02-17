@@ -26,4 +26,4 @@ _Click images to view full size_
 
 For details about the format of the JSON file, continue to...
 
-[Schema](./Schema)
+[Schema](Schema)
