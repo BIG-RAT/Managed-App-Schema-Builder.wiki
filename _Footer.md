@@ -1,2 +1,2 @@
-Managed App Schema Builder is licensed by Leslie Helou under  
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+Managed App Schema Builder is [licensed](license) by Leslie Helou under  
+[The MIT License](https://opensource.org/licenses/MIT)
