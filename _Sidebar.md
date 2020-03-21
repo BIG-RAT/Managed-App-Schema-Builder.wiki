@@ -9,4 +9,5 @@
     * [integer (from list)](integer%20&lpar;from%20list&rpar;)
     * [string](string)
     
-[License](license)
+4. [Troubleshooting](Troubleshooting)
+5. [License](license)

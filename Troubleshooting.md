@@ -1,0 +1,2 @@
+### Why does Jamf Pro not accept my manifest?
+While the  Managed App Schema Builder application does a pretty good job of creating correctly formatted JSON Schema manifests, it can't account for poor data. If copying text to paste into the application, eliminate invisible characters such as *tabs* and *returns*. These characters are not valid.
