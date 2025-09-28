@@ -42,4 +42,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[integer](./integer)
+[integer](integer)
