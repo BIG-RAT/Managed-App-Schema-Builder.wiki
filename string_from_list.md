@@ -1,3 +1,5 @@
+# string (from list)
+
 Allows admins to choose a setting from a list of items that each correspond to a string. When choosing this value type, additional attributes become available. Enter a comma-separated list of titles and a comma-separated list of corresponding string values.
 
 ![Managed App Schema Builder app string from list](images/app_window_string_from_list.png)
