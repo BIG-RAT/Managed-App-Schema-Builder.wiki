@@ -8,11 +8,11 @@ _Click images to view full size_
 
 3. Click the Add button ( + ) to add a new key to the manifest.  
   
-  [![Managed App Schema Builder app window for new key](images/app_window_new_key.png)](images/app_window_new_key.png)
+  ![Managed App Schema Builder app window for new key](images/app_window_new_key.png)
 
 4. Select the desired key type from the list. 
   
-  [![Managed App Schema Builder key types](images/key_types.png)](images/key_types.png)
+  [![Managed App Schema Builder key types](images/app_window_select_key_type.png)](images/key_types.png)
 
   The following attributes can be defined for all keys:
   * Required - whether or not the key is required in the manifest.
