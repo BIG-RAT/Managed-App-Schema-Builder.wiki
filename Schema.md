@@ -35,8 +35,6 @@ Available value types are:
 * string (from list) - a menu of items corresponding to some string
 * string array - add one or more text fields
 
-[![Managed App Schema Builder app window for value types](images/app_window_select_value_type.png)](images/app_window_select_value_type.png)
-
 For additional schema formats, continue to...
 
 [boolean](./boolean)
