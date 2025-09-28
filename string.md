@@ -42,4 +42,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[string (from list)](./string-(from-list).md)
+[string (from list)](./string_from_list.md)
