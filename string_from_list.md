@@ -46,4 +46,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[string array](./string%20array.md)
+[string array](./string_array.md)

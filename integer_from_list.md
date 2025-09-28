@@ -39,4 +39,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[integer array](./integer%20array.md)
+[integer array](./integer_array.md)
