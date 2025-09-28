@@ -3,10 +3,10 @@
 3. [Schema](Schema)  
     * [boolean](boolean)
     * [integer](integer)
-    * [integer (from list)](integer%20from%20list)
+    * [integer (from list)](integer%20(from%20list))
     * [integer array](integer%20array)
     * [string](string)
-    * [string (from list)](string%20from%20list)
+    * [string (from list)](string%20(from%20list))
     * [string array](string%20array)
     
 4. [Importing](Importing)
