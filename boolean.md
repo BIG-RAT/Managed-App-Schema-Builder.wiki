@@ -1,27 +1,31 @@
 A boolean allows admins to specify a setting as either true or false.
 
-[![Managed App Schema Builder app boolean](images/app_window_boolean.png)](images/app_window_boolean.png)
+![Managed App Schema Builder app boolean](images/app_window_boolean.png)
 
 A manifest boolean for a fictional app called Disk Manager includes the following:
 
 ```
 "askForPassword": {
-	"title": "Ask for password",
-	"description": "Set Disk Manager application to require a password.",
-	"property_order": 1,
-	"anyOf": [
-		{"type": "null", "title": "Not Configured"},
+	"title": "Ask for Password",
+	"description": "whether or not to ask for a password",
+	"default": true,
+	"property_order": 20,
+	"type": "boolean",
+	"options": {
+		"infoText": "set to true if specifying a password delay"
+	},
+	"links": [
 		{
-			"title": "Configured",
-			"type": "boolean"
+			"rel": "additional info",
+			"href": "https://www.diskmanager.info"
 		}
 	]
-},
+}
 ```
 
 Jamf Pro will display:
 
-[![Jamf Pro boolean display](images/jamf_pro_boolean.png)](images/jamf_pro_boolean.png)
+![Jamf Pro boolean display](images/jamf_pro_boolean.png)
 
 This generates the XML equivalent of:
 
@@ -38,4 +42,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[date](date)
+[integer](./integer)

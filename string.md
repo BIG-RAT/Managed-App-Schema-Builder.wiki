@@ -1,27 +1,31 @@
 A string allows admins to enter a value that will use the string format allowing for alphanumeric characters, special characters and longer text.
 
-[![Managed App Schema Builder app string](images/app_window_string.png)](images/app_window_string.png)
+![Managed App Schema Builder app string](images/app_window_string.png)
+
+Note, if a default value is set it will override the placeholder value.
 
 A manifest array for a fictional app called Disk Manager includes the following:
 
 ```
-"downloadDirectory": {
-	"title": "Download directory",
-	"description": "Choose the default location for downloading working files.",
-	"property_order": 3,
-	"anyOf": [
-		{"type": "null", "title": "Not Configured"},
-		{
-			"title": "Configured",
-			"type": "string"
+"DownloadDirectory": {
+	"title": "Download Directory",
+	"description": "Local directory for downloads",
+	"property_order": 15,
+	"type": "string",
+	"options": {
+		"infoText": "",
+		"inputAttributes": {
+			"placeholder": "~/Downloads/Disk Manager"
 		}
-	]
-},
+	}
+}
 ```
 
 Jamf Pro will display:
 
-[![Jamf Pro string display](images/jamf_pro_string.png)](images/jamf_pro_string.png)
+![Jamf Pro string display](images/jamf_pro_string.png)
+
+Note, '~/Downloads/Disk Manager' is a placeholder and will not be included in the manifest. Either a default value needs to be set or text manually entered.
 
 This generates the XML equivalent of:
 
@@ -31,7 +35,11 @@ This generates the XML equivalent of:
 <plist version="1.0">
   <dict>
     <key>downloadDirectory</key>
-    <string>~/Downloads/Disk Manager</string>
+    <string></string>
   </dict>
 </plist>
 ```
+
+For additional schema formats, continue to...
+
+[string (from list)](./string%20(from%20list).md)

@@ -1,22 +1,26 @@
 An integer allows admins to type a whole number into a field to specify a setting.
 
-[![Managed App Schema Builder app integer](images/app_window_integer.png)](images/app_window_integer.png)
+![Managed App Schema Builder app integer](images/app_window_integer.png)
 
 A manifest integer for a fictional app called Disk Manager includes the following:
 
 ```
-"diskCacheSize": {
-	"title": "Disk cache size",
-	"description": "Limits the amount of space for temporary caches.",
+"DiskCacheSize": {
+	"title": "Disk Cache Size",
+	"description": "Size of the disk cache",
+	"default": 25600,
 	"property_order": 5,
-	"anyOf": [
-		{"type": "null", "title": "Not Configured"},
+	"type": "integer",
+	"options": {
+		"infoText": "size in bytes"
+	},
+	"links": [
 		{
-			"title": "Configured",
-			"type": "integer"
+			"rel": "covert to bytes",
+			"href": "http://www.converttobytes.com"
 		}
 	]
-},
+}
 ```
 
 Jamf Pro will display:
@@ -38,4 +42,4 @@ This generates the XML equivalent of:
 
 For additional schema formats, continue to...
 
-[integer (from list)](integer%20&lpar;from%20list&rpar;)
+[integer (from list)](./integer%20(from%20list).md)

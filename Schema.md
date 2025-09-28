@@ -8,15 +8,16 @@ A manifest for a fictional app called Disk Manager may include this title sectio
 
 ```
 {
-"title": "Disk Manager (com.mooserat.diskmanager)",
-"description": "Managed settings for Disk Manager",
+	"_appTitle": "Disk Manager",
+	"_exported": "MASB",
+    "title": "Disk Manager",
+    "description": "Managed settings for Disk Manager",
 ```
-
-Optional tweak: Consider adding some metadata to this section to include authorship and feedback information.
+This includes some metadata; listing the app tittle and indicating it was saved (exported) by Managed Add Schema Builder. You might also consider adding some metadata yourself to this section, to include authorship and feedback information.
 
 ```
 {
-    "title": "Disk Manager (net.talkingmoose.diskmanager)",
+    "title": "Disk Manager",
     "description": "Manages Disk Manager application settings",
     "__version": "10",
     "__feedback": "help@mooserat.com",
@@ -26,15 +27,16 @@ Managed App Schema Builder generates schema for several value types. Choosing th
 
 Available value types are:
 
-* array - add one or more text fields, each in string format
 * boolean - true or false
-* date - formatted as a date string such as 2019-07-20T20:01:20Z
 * integer - a text field in integer format
-* integer (from list) - a menu of items corresponding to integer format
+* integer (from list) - a menu of items corresponding to some integer
+* integer array - add one or more integer fields
 * string - a text field in string format
+* string (from list) - a menu of items corresponding to some string
+* string array - add one or more text fields
 
 [![Managed App Schema Builder app window for value types](images/app_window_select_value_type.png)](images/app_window_select_value_type.png)
 
 For additional schema formats, continue to...
 
-[array](./array)
+[boolean](./boolean)
